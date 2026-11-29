@@ -43,11 +43,17 @@ async def macchine(update: Update, context: ContextTypes.DEFAULT_TYPE):
         options=OPZIONI_MACCHINE,
     )
 
+async def hello(update: Update, context: ContextTypes.DEFAULT_TYPE):
+    await context.bot.send_message(
+        update.message.chat_id,
+        text="Ciao Bavi, mi sono aggiornato automaticamente"
+    )
 
 def main():
     app = Application.builder().token(TOKEN).build()
     app.add_handler(CommandHandler("allenamento", allenamento))
     app.add_handler(CommandHandler("macchine", macchine))
+    app.add_handler(CommandHandler("hello", hello))
     app.run_polling()
 
 
