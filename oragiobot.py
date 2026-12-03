@@ -46,7 +46,7 @@ async def macchine(update: Update, context: ContextTypes.DEFAULT_TYPE):
 async def hello(update: Update, context: ContextTypes.DEFAULT_TYPE):
     await context.bot.send_message(
         update.message.chat_id,
-        text="Ciao Bavi, mi sono aggiornato automaticamente"
+        text="Ciao a tutti, sono vivo :)"
     )
 
 def main():
